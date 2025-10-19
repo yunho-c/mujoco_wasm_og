@@ -33,7 +33,15 @@
         <div id="appbody" style="position: absolute;">
             <!--<div id="error"></div>
             <script type="module" src="./examples/Debug.js"></script>-->
-            <script type="module" src="./examples/main.js"></script>
+            <script type="module">
+                const search = new URLSearchParams(window.location.search);
+                const demo = search.get('demo');
+                const modulePath = demo === 'multi'
+                  ? './examples/multiModelPrototype.js'
+                  : './examples/main.js';
+
+                import(modulePath);
+            </script>
         </div>
     </body>
 </html>

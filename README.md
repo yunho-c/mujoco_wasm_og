@@ -24,6 +24,13 @@ This repo is a fork of @stillonearth 's starter repository, adding tons of funct
 
 ### [See a more Advanced Example Here](https://kzakka.com/robopianist/)
 
+### Prototype: load multiple XML scenes simultaneously
+
+For a minimal example that keeps several `mjModel`/`mjData` pairs alive at once, open the
+[demo page](https://zalo.github.io/mujoco_wasm/?demo=multi). The prototype loads the humanoid,
+Shadow Hand, and mug scenes together, steps each simulation on the same animation frame, and shows
+the first few joint positions updating live.
+
 ## Building
 
 **1. Install emscripten**
